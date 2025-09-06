@@ -1,0 +1,56 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" type="image/png" sizes="32x32" href="./assets/images/favicon-32x32.png">
+  <link rel="stylesheet" href="./style.css">
+  <title>Age calculator app | pratov.uz</title>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <section>
+        <label>
+          DAY
+          <input type="number" id="inputDay" placeholder="DD">
+        </label>
+        <span class="warning hidden">Must be a valid day</span>
+      </section>
+      <section>
+        <label>
+          MONTH
+          <input type="number" id="inputMonth" placeholder="MM">
+        </label>
+        <span class="warning hidden">Must be a valid month</span>
+      </section>
+      <section>
+        <label>
+          YEAR
+          <input type="number" id="inputYear" placeholder="YYYY">
+        </label>
+        <span class="warning hidden">Must be in the past</span>
+      </section>
+    </header>
+    <div id="btn">
+      <button onclick="handleButton()">
+        <svg xmlns="http://www.w3.org/2000/svg" width="40" height="40" viewBox="0 0 46 44" >
+          <g fill="none" stroke="#FFF" stroke-width="4" >
+            <path d="M1 22.019C8.333 21.686 23 25.616 23 44M23 44V0M45 22.019C37.667 21.686 23 25.616 23 44"/>
+          </g>
+        </svg>
+      </button>
+      <span></span>
+    </div>
+    <div id="result">
+      <div>
+        <p><span class="dates">--</span><span>years</span></p>
+        <p><span class="dates">--</span><span>months</span></p>
+        <p><span class="dates">--</span><span>days</span></p>
+      </div>
+      <h1>by <a href="http://pratov.uz" target="_blank">PRATOV.UZ</a></h1>
+    </div>
+  </div>
+  <script src="./script.js"></script>
+</body>
+</html>
